@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-11-30-08h00",
+  "libelle": "lundi 30 novembre 2026, 8 h",
+  "total": 20,
+  "date": "2026-11-30",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 30,
+  "mois": "novembre",
+  "annee": 2026,
+  "jour_semaine": "lundi",
+  "pdf": "pdf/2026-11-30-08h00.pdf",
+  "nb_sources": 42,
+  "themes": [
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 4
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 1
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 6
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 4
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 3
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 1
+   }
+  ],
+  "extrait": "Le ministre des Travaux publics et des Infrastructures de base a dirigé une réunion d'évaluation concernant l'avancement des programmes de développement et d'entretien des routes et des aéroports à travers le territoire national…"
+ },
+ {
   "id": "2026-11-29-14h00",
   "libelle": "dimanche 29 novembre 2026, 14 h",
   "total": 2,
