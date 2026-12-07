@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-07-14h00",
+  "libelle": "lundi 7 décembre 2026, 14 h",
+  "total": 15,
+  "date": "2026-12-07",
+  "heure": 14,
+  "minute": 0,
+  "horaire": "14 h",
+  "jour": 7,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "lundi",
+  "pdf": "pdf/2026-12-07-14h00.pdf",
+  "nb_sources": 42,
+  "themes": [
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 6
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 5
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 0
+   }
+  ],
+  "extrait": "Exclusif — FAF : un méga-complexe footballistique de 10 à 12 stades sera construit en Algérie : Walid Sadi et la FIFA s’accordent sur un projet d’envergure"
+ },
+ {
   "id": "2026-12-07-08h00",
   "libelle": "lundi 7 décembre 2026, 8 h",
   "total": 16,
