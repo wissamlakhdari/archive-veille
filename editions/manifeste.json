@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-07-08h00",
+  "libelle": "lundi 7 décembre 2026, 8 h",
+  "total": 16,
+  "date": "2026-12-07",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 7,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "lundi",
+  "pdf": "pdf/2026-12-07-08h00.pdf",
+  "nb_sources": 42,
+  "themes": [
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 6
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 1
+   },
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 1
+   }
+  ],
+  "extrait": "Il a reçu hier une délégation du FMI : Adjal expose la feuille de route de son secteur"
+ },
+ {
   "id": "2026-12-06-20h40",
   "libelle": "dimanche 6 décembre 2026, 20 h 40",
   "total": 8,
