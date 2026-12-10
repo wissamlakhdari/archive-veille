@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-10-08h00",
+  "libelle": "jeudi 10 décembre 2026, 8 h",
+  "total": 36,
+  "date": "2026-12-10",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 10,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "jeudi",
+  "pdf": "pdf/2026-12-10-08h00.pdf",
+  "nb_sources": 42,
+  "themes": [
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 15
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 4
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 4
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 2
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 6
+   }
+  ],
+  "extrait": "Le groupe Stellantis a réaffirmé, lors d'une visite officielle le 9 décembre 2026, son objectif d'atteindre une capacité de production annuelle de 135 000 véhicules à l'horizon 2028 dans son usine Fiat de Tafraoui, à Oran."
+ },
+ {
   "id": "2026-12-09-14h00",
   "libelle": "mercredi 9 décembre 2026, 14 h",
   "total": 23,
