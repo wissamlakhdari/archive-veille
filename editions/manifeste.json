@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-16-15h14",
+  "libelle": "mercredi 16 décembre 2026, 15 h 14",
+  "total": 25,
+  "date": "2026-12-16",
+  "heure": 15,
+  "minute": 14,
+  "horaire": "15 h 14",
+  "jour": 16,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "mercredi",
+  "pdf": "pdf/2026-12-16-15h14.pdf",
+  "nb_sources": 42,
+  "themes": [
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 16
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 3
+   }
+  ],
+  "extrait": "Extrait de l'article : « Selon l’agence de presse britannique, «environ 4 000 travailleurs se sont rassemblés pour manifester devant l’usine Volkswagen de Zwickau, dans l’est de l’Allemagne, où des discussions étaient prévues…"
+ },
+ {
   "id": "2026-12-16-08h00",
   "libelle": "mercredi 16 décembre 2026, 8 h",
   "total": 32,
