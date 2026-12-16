@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-16-08h00",
+  "libelle": "mercredi 16 décembre 2026, 8 h",
+  "total": 32,
+  "date": "2026-12-16",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 16,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "mercredi",
+  "pdf": "pdf/2026-12-16-08h00.pdf",
+  "nb_sources": 42,
+  "themes": [
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 7
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 9
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 11
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 3
+   }
+  ],
+  "extrait": "Les ministres des Transports et de l'Industrie se sont réunis à Alger pour concrétiser un projet de société mixte dédiée à la production de matériel ferroviaire, incluant locomotives et wagons."
+ },
+ {
   "id": "2026-12-15-15h26",
   "libelle": "mardi 15 décembre 2026, 15 h 26",
   "total": 7,
